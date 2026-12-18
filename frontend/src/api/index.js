@@ -1,10 +1,8 @@
 import axios from "axios";
 
-const API_BASE =
-  import.meta.env.VITE_API_URL ||
-  (import.meta.env.PROD
-    ? "https://airport-ride-pooling-1.onrender.com"
-    : "http://localhost:3000");
+const API_BASE = import.meta.env.PROD
+  ? "https://airport-ride-pooling-1.onrender.com"
+  : import.meta.env.VITE_API_URL || "http://localhost:3000";
 
 const api = axios.create({
   baseURL: API_BASE,
